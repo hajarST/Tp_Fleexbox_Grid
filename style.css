@@ -1,0 +1,183 @@
+/* ==========================================================
+   TP : FLEXBOX ET GRID
+   Fichier CSS : style.css
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. MISE EN FORME GENERALE
+   ---------------------------------------------------------- */
+
+body {
+    margin: 0;                   /* Supprime la marge par défaut */
+    font-family: Arial, sans-serif;
+}
+
+
+/* ----------------------------------------------------------
+   2. FLEXBOX : HEADER ET MENU DE NAVIGATION
+   ---------------------------------------------------------- */
+
+/*
+   Le header est le conteneur Flexbox.
+   Ses enfants directs sont : h1 et nav.
+   display:flex les place sur un même axe (row par défaut).
+*/
+.header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+
+    display: flex;               /* Active Flexbox */
+
+    justify-content: space-between;
+    /* Distribue h1 et nav aux deux extrémités */
+
+    align-items: center;
+    /* Aligne h1 et nav au centre de l'axe secondaire */
+}
+
+/*
+   nav est également un conteneur Flexbox.
+   Ses enfants directs sont les trois liens a.
+*/
+nav {
+    display: flex;               /* Place les liens horizontalement */
+    gap: 20px;                   /* Espace entre les liens */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;        /* Supprime le soulignement */
+}
+
+
+/* ----------------------------------------------------------
+   3. FLEXBOX : CONTENEUR, AXES ET DIRECTION
+   ---------------------------------------------------------- */
+
+.section-flex {
+    padding: 30px;
+    text-align: center;
+}
+
+.conteneur-flex {
+    display: flex;               /* Active Flexbox */
+
+    flex-direction: row;
+    /* row : les éléments sont disposés sur une ligne */
+
+    justify-content: center;
+    /* Centre les blocs sur l'axe principal */
+
+    align-items: center;
+    /* Centre les blocs sur l'axe secondaire */
+
+    gap: 20px;                   /* Espace entre les blocs */
+
+    height: 250px;               /* Donne de la hauteur au conteneur */
+    background-color: #e9ecef;
+}
+
+/*
+   Chaque box devient elle-même un conteneur Flexbox
+   pour centrer son texte horizontalement et verticalement.
+*/
+.box {
+    width: 120px;
+    height: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.box1 {
+    background-color: #0077b6;
+}
+
+.box2 {
+    background-color: #f77f00;
+}
+
+.box3 {
+    background-color: #6a4c93;
+}
+
+
+/* ----------------------------------------------------------
+   4. CSS GRID : GALERIE
+   ---------------------------------------------------------- */
+
+/*
+   galerie est le conteneur Grid.
+   Les six cartes sont ses enfants directs.
+*/
+.section-grid {
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+.section-grid h2 {
+    text-align: center;
+}
+
+.galerie {
+    display: grid;                /* Active CSS Grid */
+
+    grid-template-columns: 1fr 1fr 1fr;
+    /* Crée trois colonnes de largeur égale */
+
+    gap: 20px;                    /* Espacement entre lignes et colonnes */
+}
+
+.carte {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.carte h3 {
+    color: #0077b6;
+}
+
+
+/* ----------------------------------------------------------
+   5. EXERCICES DE MODIFICATION
+   ----------------------------------------------------------
+
+   Exercice 1 :
+   Dans .header, remplacer space-between par center.
+
+   Exercice 2 :
+   Dans .conteneur-flex, tester :
+   justify-content: flex-start;
+   justify-content: flex-end;
+   justify-content: space-around;
+   justify-content: space-between;
+
+   Exercice 3 :
+   Remplacer flex-direction: row par column.
+   Observer le changement de direction des blocs.
+
+   Exercice 4 :
+   Tester align-items: flex-start puis flex-end.
+
+   Exercice 5 :
+   Dans .galerie, remplacer les trois 1fr par deux 1fr :
+   grid-template-columns: 1fr 1fr;
+   Observer la disposition des cartes.
+
+   Exercice 6 :
+   Essayer quatre colonnes :
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+
+   Exercice 7 :
+   Modifier gap: 20px en gap: 40px.
+
+   Important : les lignes ci-dessus sont des commentaires.
+   Pour tester, écrire la propriété dans la bonne règle CSS
+   et supprimer ou remplacer l'ancienne valeur.
+   ---------------------------------------------------------- */

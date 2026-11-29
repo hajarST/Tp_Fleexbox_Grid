@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Flexbox et Grid</title>
+
+    <!-- Liaison entre le fichier HTML et le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- EXEMPLE 1 : FLEXBOX - HEADER ET MENU -->
+    <header class="header">
+        <!-- Enfant 1 du conteneur Flexbox -->
+        <h1>TechFormation</h1>
+
+        <!-- Enfant 2 : menu de navigation -->
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#">Cours</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- EXEMPLE 2 : FLEXBOX - ALIGNEMENT ET AXES -->
+    <section class="section-flex">
+        <h2>Exemple Flexbox</h2>
+
+        <!-- Parent Flexbox : les trois blocs sont ses enfants -->
+        <div class="conteneur-flex">
+            <div class="box box1">Bloc 1</div>
+            <div class="box box2">Bloc 2</div>
+            <div class="box box3">Bloc 3</div>
+        </div>
+    </section>
+
+
+    <!-- EXEMPLE 3 : CSS GRID - GALERIE DE FORMATIONS -->
+    <section class="section-grid">
+        <h2>Exemple CSS Grid</h2>
+
+        <!-- Parent Grid : les six cartes sont ses enfants -->
+        <div class="galerie">
+            <div class="carte">
+                <h3>HTML</h3>
+                <p>Structure d'une page web.</p>
+            </div>
+
+            <div class="carte">
+                <h3>CSS</h3>
+                <p>Mise en forme des pages.</p>
+            </div>
+
+            <div class="carte">
+                <h3>JavaScript</h3>
+                <p>Ajouter de l'interactivité.</p>
+            </div>
+
+            <div class="carte">
+                <h3>Python</h3>
+                <p>Apprendre la programmation.</p>
+            </div>
+
+            <div class="carte">
+                <h3>Java</h3>
+                <p>Développer des applications.</p>
+            </div>
+
+            <div class="carte">
+                <h3>Réseaux</h3>
+                <p>Comprendre les réseaux informatiques.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
